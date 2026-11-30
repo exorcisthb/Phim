@@ -193750,6 +193750,66 @@
     "rating": 4.4
   },
   {
+    "slug": "mac-ket-voi-me-thong-gia-phan-1",
+    "title": "Mắc Kẹt Với Mẹ Thông Gia (Phần 1)",
+    "origin_title": "Stranded With My Mother-in-Law (Season 1)",
+    "year": 2023,
+    "genre": "Hành Động",
+    "country": "Brazil",
+    "type": "series",
+    "quality": "1080p FHD",
+    "duration": "8 Tập (40 phút/tập)",
+    "poster": "https://phimimg.com/upload/vod/20251215-1/13bf90b2e6e2c2a7e6d48f819ebe5b23.jpg",
+    "backdrop": "https://phimimg.com/upload/vod/20251215-1/07bdf7dabc4bdf6b2eb2452b5f989828.jpg",
+    "description": "Để giành giải thưởng thay đổi cuộc đời, các cặp đôi dấn thân vào cuộc hành trình đến thiên đường trần gian và đương đầu với nhiều thử thách... với sự hỗ trợ của mẹ chồng/mẹ vợ.",
+    "m3u8_url": "https://s3.phim1280.tv/20240326/lK0Li5PH/index.m3u8",
+    "local_mp4": "E:\\Phim\\Phim_Le_MP4\\mac-ket-voi-me-thong-gia-phan-1.mp4",
+    "episodes": [
+      {
+        "name": "Tập 01",
+        "slug": "tap-01",
+        "link_m3u8": "https://s3.phim1280.tv/20240326/lK0Li5PH/index.m3u8"
+      },
+      {
+        "name": "Tập 02",
+        "slug": "tap-02",
+        "link_m3u8": "https://s3.phim1280.tv/20240326/gV3ZCA8J/index.m3u8"
+      },
+      {
+        "name": "Tập 03",
+        "slug": "tap-03",
+        "link_m3u8": "https://s3.phim1280.tv/20240326/mqA2El6c/index.m3u8"
+      },
+      {
+        "name": "Tập 04",
+        "slug": "tap-04",
+        "link_m3u8": "https://s3.phim1280.tv/20240326/nIIDzByS/index.m3u8"
+      },
+      {
+        "name": "Tập 05",
+        "slug": "tap-05",
+        "link_m3u8": "https://s3.phim1280.tv/20240326/rpbqUBTo/index.m3u8"
+      },
+      {
+        "name": "Tập 06",
+        "slug": "tap-06",
+        "link_m3u8": "https://s3.phim1280.tv/20240326/fmrqOyWI/index.m3u8"
+      },
+      {
+        "name": "Tập 07",
+        "slug": "tap-07",
+        "link_m3u8": "https://s3.phim1280.tv/20240326/PUZ4lLkv/index.m3u8"
+      },
+      {
+        "name": "Tập 08",
+        "slug": "tap-08",
+        "link_m3u8": "https://s3.phim1280.tv/20240326/0lz5Tkiq/index.m3u8"
+      }
+    ],
+    "id": 3661,
+    "rating": 4.4
+  },
+  {
     "slug": "dai-hai-chien-noryang-bien-chet",
     "title": "Đại Hải Chiến Noryang: Biển Chết",
     "origin_title": "Noryang: Deadly Sea",
@@ -193771,7 +193831,7 @@
         "link_m3u8": "https://s3.phim1280.tv/20240509/lXFcFNRI/index.m3u8"
       }
     ],
-    "id": 3661,
+    "id": 3662,
     "rating": 4.3
   },
   {
@@ -193821,7 +193881,7 @@
         "link_m3u8": "https://s1.phim1280.tv/20231231/9XCZF0ns/index.m3u8"
       }
     ],
-    "id": 3662,
+    "id": 3663,
     "rating": 4.3
   },
   {
@@ -193891,7 +193951,7 @@
         "link_m3u8": "https://s5.phim1280.tv/20250108/UnwcCD3z/index.m3u8"
       }
     ],
-    "id": 3663,
+    "id": 3664,
     "rating": 4.3
   },
   {
@@ -193916,7 +193976,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20250915/LXqgHOKP/index.m3u8"
       }
     ],
-    "id": 3664,
+    "id": 3665,
     "rating": 4.3
   },
   {
@@ -194061,7 +194121,7 @@
         "link_m3u8": "https://s3.phim1280.tv/20240325/FOJTRYNy/index.m3u8"
       }
     ],
-    "id": 3665,
+    "id": 3666,
     "rating": 4.3
   },
   {
@@ -194121,7 +194181,7 @@
         "link_m3u8": "https://s1.phim1280.tv/20240314/wVkIpZXE/index.m3u8"
       }
     ],
-    "id": 3666,
+    "id": 3667,
     "rating": 4.3
   },
   {
@@ -194191,7 +194251,7 @@
         "link_m3u8": "https://s2.phim1280.tv/20240117/74GWu7JQ/index.m3u8"
       }
     ],
-    "id": 3667,
+    "id": 3668,
     "rating": 4.3
   },
   {
@@ -194216,7 +194276,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20251010/rtWMX5Yc/index.m3u8"
       }
     ],
-    "id": 3668,
+    "id": 3669,
     "rating": 4.3
   },
   {
@@ -194296,7 +194356,7 @@
         "link_m3u8": "https://s1.phim1280.tv/20240307/rzA8GQAI/index.m3u8"
       }
     ],
-    "id": 3669,
+    "id": 3670,
     "rating": 4.3
   },
   {
@@ -194321,7 +194381,7 @@
         "link_m3u8": "https://s3.phim1280.tv/20240819/0JrZRhlu/index.m3u8"
       }
     ],
-    "id": 3670,
+    "id": 3671,
     "rating": 4.3
   },
   {
@@ -194346,7 +194406,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260109/jclBjgvQ/index.m3u8"
       }
     ],
-    "id": 3671,
+    "id": 3672,
     "rating": 4.3
   },
   {
@@ -194411,7 +194471,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20250920/OIW7KIPb/index.m3u8"
       }
     ],
-    "id": 3672,
+    "id": 3673,
     "rating": 4.3
   },
   {
@@ -194436,7 +194496,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260710/lJBIw7YZ/index.m3u8"
       }
     ],
-    "id": 3673,
+    "id": 3674,
     "rating": 4.3
   },
   {
@@ -194461,7 +194521,7 @@
         "link_m3u8": "https://vip.opstream17.com/20251120/23094_6c4ce2d6/index.m3u8"
       }
     ],
-    "id": 3674,
+    "id": 3675,
     "rating": 4.3
   },
   {
@@ -194486,7 +194546,7 @@
         "link_m3u8": "https://vip.opstream12.com/20251124/30512_534399ab/index.m3u8"
       }
     ],
-    "id": 3675,
+    "id": 3676,
     "rating": 4.3
   },
   {
@@ -194511,7 +194571,7 @@
         "link_m3u8": "https://vip.opstream12.com/20250822/27985_b1a5a84a/index.m3u8"
       }
     ],
-    "id": 3676,
+    "id": 3677,
     "rating": 4.3
   },
   {
@@ -194536,7 +194596,7 @@
         "link_m3u8": "https://s3.phim1280.tv/20230828/yIQfb4G5/index.m3u8"
       }
     ],
-    "id": 3677,
+    "id": 3678,
     "rating": 4.3
   },
   {
@@ -194561,7 +194621,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260112/j1TVUL1z/index.m3u8"
       }
     ],
-    "id": 3678,
+    "id": 3679,
     "rating": 4.3
   },
   {
@@ -194631,7 +194691,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20250829/JmPs0TFr/index.m3u8"
       }
     ],
-    "id": 3679,
+    "id": 3680,
     "rating": 4.3
   },
   {
@@ -194656,7 +194716,7 @@
         "link_m3u8": "https://s3.phim1280.tv/20240428/LDYdsSgJ/index.m3u8"
       }
     ],
-    "id": 3680,
+    "id": 3681,
     "rating": 4.3
   },
   {
@@ -194756,7 +194816,7 @@
         "link_m3u8": "https://s1.phim1280.tv/20240314/Fu9FPsBm/index.m3u8"
       }
     ],
-    "id": 3681,
+    "id": 3682,
     "rating": 4.3
   },
   {
@@ -194831,7 +194891,7 @@
         "link_m3u8": "https://s2.phim1280.tv/20240119/RI2W8gR9/index.m3u8"
       }
     ],
-    "id": 3682,
+    "id": 3683,
     "rating": 4.3
   },
   {
@@ -194931,7 +194991,7 @@
         "link_m3u8": "https://s4.phim1280.tv/20250220/iNDtsBNu/index.m3u8"
       }
     ],
-    "id": 3683,
+    "id": 3684,
     "rating": 4.3
   },
   {
@@ -194991,7 +195051,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260614/ijDYbYFN/index.m3u8"
       }
     ],
-    "id": 3684,
+    "id": 3685,
     "rating": 4.3
   },
   {
@@ -195016,7 +195076,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20250623/4F76OuQe/index.m3u8"
       }
     ],
-    "id": 3685,
+    "id": 3686,
     "rating": 4.3
   },
   {
@@ -195041,7 +195101,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20251205/TUbWRCLV/index.m3u8"
       }
     ],
-    "id": 3686,
+    "id": 3687,
     "rating": 4.3
   },
   {
@@ -195066,7 +195126,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260530/kfHQnge3/index.m3u8"
       }
     ],
-    "id": 3687,
+    "id": 3688,
     "rating": 4.3
   },
   {
@@ -195091,7 +195151,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260123/wfd8SQHf/index.m3u8"
       }
     ],
-    "id": 3688,
+    "id": 3689,
     "rating": 4.3
   },
   {
@@ -195126,7 +195186,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260530/H1w3g4fj/index.m3u8"
       }
     ],
-    "id": 3689,
+    "id": 3690,
     "rating": 4.3
   },
   {
@@ -195176,7 +195236,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260331/iPpO1wDB/index.m3u8"
       }
     ],
-    "id": 3690,
+    "id": 3691,
     "rating": 4.3
   },
   {
@@ -195201,7 +195261,7 @@
         "link_m3u8": "https://s2.phim1280.tv/20230915/G1zv7CoU/index.m3u8"
       }
     ],
-    "id": 3691,
+    "id": 3692,
     "rating": 4.3
   },
   {
@@ -195226,7 +195286,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260112/jF6xM42b/index.m3u8"
       }
     ],
-    "id": 3692,
+    "id": 3693,
     "rating": 4.3
   },
   {
@@ -195286,7 +195346,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260129/N2NbSLmc/index.m3u8"
       }
     ],
-    "id": 3693,
+    "id": 3694,
     "rating": 4.3
   },
   {
@@ -195366,7 +195426,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260409/onFbbt7h/index.m3u8"
       }
     ],
-    "id": 3694,
+    "id": 3695,
     "rating": 4.3
   },
   {
@@ -195391,7 +195451,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260420/LXZKdJsr/index.m3u8"
       }
     ],
-    "id": 3695,
+    "id": 3696,
     "rating": 4.3
   },
   {
@@ -195416,7 +195476,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260814/pXguq5xE/index.m3u8"
       }
     ],
-    "id": 3696,
+    "id": 3697,
     "rating": 4.3
   },
   {
@@ -195476,7 +195536,7 @@
         "link_m3u8": "https://s3.phim1280.tv/20240503/k2budgEY/index.m3u8"
       }
     ],
-    "id": 3697,
+    "id": 3698,
     "rating": 4.3
   },
   {
@@ -195571,7 +195631,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20251012/SE7NYby6/index.m3u8"
       }
     ],
-    "id": 3698,
+    "id": 3699,
     "rating": 4.3
   },
   {
@@ -195596,7 +195656,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260320/hfywMbKA/index.m3u8"
       }
     ],
-    "id": 3699,
+    "id": 3700,
     "rating": 4.3
   },
   {
@@ -195666,7 +195726,7 @@
         "link_m3u8": "https://s5.phim1280.tv/20250112/dYrGd7cc/index.m3u8"
       }
     ],
-    "id": 3700,
+    "id": 3701,
     "rating": 4.3
   },
   {
@@ -195776,7 +195836,7 @@
         "link_m3u8": "https://s3.phim1280.tv/20240515/nT7Z0x4R/index.m3u8"
       }
     ],
-    "id": 3701,
+    "id": 3702,
     "rating": 4.3
   },
   {
@@ -195876,7 +195936,7 @@
         "link_m3u8": "https://s3.phim1280.tv/20240513/NofuhIzF/index.m3u8"
       }
     ],
-    "id": 3702,
+    "id": 3703,
     "rating": 4.3
   },
   {
@@ -195901,7 +195961,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260217/5AvKhOyL/index.m3u8"
       }
     ],
-    "id": 3703,
+    "id": 3704,
     "rating": 4.3
   },
   {
@@ -195926,7 +195986,7 @@
         "link_m3u8": "https://vip.opstream90.com/20260323/27756_b3511c39/index.m3u8"
       }
     ],
-    "id": 3704,
+    "id": 3705,
     "rating": 4.3
   },
   {
@@ -195951,7 +196011,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260123/42RCvyUx/index.m3u8"
       }
     ],
-    "id": 3705,
+    "id": 3706,
     "rating": 4.3
   },
   {
@@ -195976,7 +196036,7 @@
         "link_m3u8": "https://vip.opstream90.com/20251109/17234_6a40c7d8/index.m3u8"
       }
     ],
-    "id": 3706,
+    "id": 3707,
     "rating": 4.3
   },
   {
@@ -196001,7 +196061,7 @@
         "link_m3u8": "https://vip.opstream15.com/20230420/38077_0a9c5ef5/index.m3u8"
       }
     ],
-    "id": 3707,
+    "id": 3708,
     "rating": 4.3
   },
   {
@@ -196026,7 +196086,7 @@
         "link_m3u8": "https://vip.opstream11.com/20220810/35421_a91c8e23/index.m3u8"
       }
     ],
-    "id": 3708,
+    "id": 3709,
     "rating": 4.3
   },
   {
@@ -196051,7 +196111,7 @@
         "link_m3u8": "https://s4.phim1280.tv/20240928/fn4a9zhi/index.m3u8"
       }
     ],
-    "id": 3709,
+    "id": 3710,
     "rating": 4.3
   },
   {
@@ -196101,7 +196161,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260402/gB0SAP4d/index.m3u8"
       }
     ],
-    "id": 3710,
+    "id": 3711,
     "rating": 4.3
   },
   {
@@ -196201,7 +196261,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260723/OqOkAjPi/index.m3u8"
       }
     ],
-    "id": 3711,
+    "id": 3712,
     "rating": 4.3
   },
   {
@@ -196281,7 +196341,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260201/vaX9YZd8/index.m3u8"
       }
     ],
-    "id": 3712,
+    "id": 3713,
     "rating": 4.3
   },
   {
@@ -196351,7 +196411,7 @@
         "link_m3u8": "https://s2.phim1280.tv/20240114/iajprgY2/index.m3u8"
       }
     ],
-    "id": 3713,
+    "id": 3714,
     "rating": 4.3
   },
   {
@@ -196451,7 +196511,7 @@
         "link_m3u8": "https://s3.phim1280.tv/20240413/3imF2Ovs/index.m3u8"
       }
     ],
-    "id": 3714,
+    "id": 3715,
     "rating": 4.3
   },
   {
@@ -196476,7 +196536,7 @@
         "link_m3u8": "https://s2.phim1280.tv/20240115/Ga29wi9y/index.m3u8"
       }
     ],
-    "id": 3715,
+    "id": 3716,
     "rating": 4.3
   },
   {
@@ -196541,7 +196601,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260320/w6EKtHPu/index.m3u8"
       }
     ],
-    "id": 3716,
+    "id": 3717,
     "rating": 4.3
   },
   {
@@ -196601,7 +196661,7 @@
         "link_m3u8": "https://s3.phim1280.tv/20240417/nYTcI6CV/index.m3u8"
       }
     ],
-    "id": 3717,
+    "id": 3718,
     "rating": 4.3
   },
   {
@@ -196651,7 +196711,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260420/jFvWnlIu/index.m3u8"
       }
     ],
-    "id": 3718,
+    "id": 3719,
     "rating": 4.3
   },
   {
@@ -196676,7 +196736,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20250724/fVPHf3Iz/index.m3u8"
       }
     ],
-    "id": 3719,
+    "id": 3720,
     "rating": 4.3
   },
   {
@@ -196701,7 +196761,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260315/wO1ZgREr/index.m3u8"
       }
     ],
-    "id": 3720,
+    "id": 3721,
     "rating": 4.3
   },
   {
@@ -196781,7 +196841,7 @@
         "link_m3u8": "https://s3.phim1280.tv/20240414/oYkA4x2f/index.m3u8"
       }
     ],
-    "id": 3721,
+    "id": 3722,
     "rating": 4.3
   },
   {
@@ -196821,7 +196881,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260530/yAi3h3G5/index.m3u8"
       }
     ],
-    "id": 3722,
+    "id": 3723,
     "rating": 4.3
   },
   {
@@ -196846,7 +196906,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260125/7lO4aMZS/index.m3u8"
       }
     ],
-    "id": 3723,
+    "id": 3724,
     "rating": 4.3
   },
   {
@@ -196946,7 +197006,7 @@
         "link_m3u8": "https://s3.phim1280.tv/20240606/NBIIYorp/index.m3u8"
       }
     ],
-    "id": 3724,
+    "id": 3725,
     "rating": 4.3
   },
   {
@@ -197046,7 +197106,7 @@
         "link_m3u8": "https://s3.phim1280.tv/20240602/qzNZpTnS/index.m3u8"
       }
     ],
-    "id": 3725,
+    "id": 3726,
     "rating": 4.3
   },
   {
@@ -197126,7 +197186,7 @@
         "link_m3u8": "https://s5.phim1280.tv/20241018/Id1kS9bo/index.m3u8"
       }
     ],
-    "id": 3726,
+    "id": 3727,
     "rating": 4.3
   },
   {
@@ -197176,7 +197236,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260508/wHiYvdnr/index.m3u8"
       }
     ],
-    "id": 3727,
+    "id": 3728,
     "rating": 4.3
   },
   {
@@ -197256,7 +197316,7 @@
         "link_m3u8": "https://s5.phim1280.tv/20241018/D0siW3Pr/index.m3u8"
       }
     ],
-    "id": 3728,
+    "id": 3729,
     "rating": 4.3
   },
   {
@@ -197281,7 +197341,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260118/7W0jSfhN/index.m3u8"
       }
     ],
-    "id": 3729,
+    "id": 3730,
     "rating": 4.3
   },
   {
@@ -197371,7 +197431,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20251009/LAcROf4U/index.m3u8"
       }
     ],
-    "id": 3730,
+    "id": 3731,
     "rating": 4.3
   },
   {
@@ -197906,7 +197966,7 @@
         "link_m3u8": "https://s5.phim1280.tv/20250411/DMmb9zFz/index.m3u8"
       }
     ],
-    "id": 3731,
+    "id": 3732,
     "rating": 4.3
   },
   {
@@ -197986,7 +198046,7 @@
         "link_m3u8": "https://s5.phim1280.tv/20241106/RPPRkCon/index.m3u8"
       }
     ],
-    "id": 3732,
+    "id": 3733,
     "rating": 4.3
   },
   {
@@ -198011,7 +198071,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260726/8hFLEXV4/index.m3u8"
       }
     ],
-    "id": 3733,
+    "id": 3734,
     "rating": 4.3
   },
   {
@@ -198051,7 +198111,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260530/LuzDPfy1/index.m3u8"
       }
     ],
-    "id": 3734,
+    "id": 3735,
     "rating": 4.3
   },
   {
@@ -198101,7 +198161,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20251217/rCnlaAgf/index.m3u8"
       }
     ],
-    "id": 3735,
+    "id": 3736,
     "rating": 4.3
   },
   {
@@ -198321,7 +198381,7 @@
         "link_m3u8": "https://s3.phim1280.tv/20240713/ihDzNumt/index.m3u8"
       }
     ],
-    "id": 3736,
+    "id": 3737,
     "rating": 4.3
   },
   {
@@ -198401,7 +198461,7 @@
         "link_m3u8": "https://s3.phim1280.tv/20240713/f7EEoHXE/index.m3u8"
       }
     ],
-    "id": 3737,
+    "id": 3738,
     "rating": 4.3
   },
   {
@@ -198426,7 +198486,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260307/hjyvmyAN/index.m3u8"
       }
     ],
-    "id": 3738,
+    "id": 3739,
     "rating": 4.3
   },
   {
@@ -198496,7 +198556,7 @@
         "link_m3u8": "https://s5.phim1280.tv/20250308/g89hNJa6/index.m3u8"
       }
     ],
-    "id": 3739,
+    "id": 3740,
     "rating": 4.3
   },
   {
@@ -198576,7 +198636,7 @@
         "link_m3u8": "https://s3.phim1280.tv/20240713/6w8SaO1l/index.m3u8"
       }
     ],
-    "id": 3740,
+    "id": 3741,
     "rating": 4.3
   },
   {
@@ -198601,7 +198661,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20250801/xJVpY6na/index.m3u8"
       }
     ],
-    "id": 3741,
+    "id": 3742,
     "rating": 4.3
   },
   {
@@ -198626,7 +198686,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260518/KTt6GYf7/index.m3u8"
       }
     ],
-    "id": 3742,
+    "id": 3743,
     "rating": 4.3
   },
   {
@@ -198686,7 +198746,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260305/cbYoXS4W/index.m3u8"
       }
     ],
-    "id": 3743,
+    "id": 3744,
     "rating": 4.3
   },
   {
@@ -198756,7 +198816,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260104/c4dQXZHU/index.m3u8"
       }
     ],
-    "id": 3744,
+    "id": 3745,
     "rating": 4.3
   },
   {
@@ -198816,7 +198876,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20251002/bCqti33K/index.m3u8"
       }
     ],
-    "id": 3745,
+    "id": 3746,
     "rating": 4.3
   },
   {
@@ -198841,7 +198901,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260513/n8EyatRN/index.m3u8"
       }
     ],
-    "id": 3746,
+    "id": 3747,
     "rating": 4.3
   },
   {
@@ -198866,7 +198926,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260530/BGaBZUSP/index.m3u8"
       }
     ],
-    "id": 3747,
+    "id": 3748,
     "rating": 4.3
   },
   {
@@ -198936,7 +198996,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20250812/5Asshqv0/index.m3u8"
       }
     ],
-    "id": 3748,
+    "id": 3749,
     "rating": 4.3
   },
   {
@@ -198961,7 +199021,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260620/ASWCXJ6M/index.m3u8"
       }
     ],
-    "id": 3749,
+    "id": 3750,
     "rating": 4.3
   },
   {
@@ -199061,7 +199121,7 @@
         "link_m3u8": "https://s5.phim1280.tv/20241108/HkC6606R/index.m3u8"
       }
     ],
-    "id": 3750,
+    "id": 3751,
     "rating": 4.3
   },
   {
@@ -199111,7 +199171,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260613/inwlVkc5/index.m3u8"
       }
     ],
-    "id": 3751,
+    "id": 3752,
     "rating": 4.3
   },
   {
@@ -199211,7 +199271,7 @@
         "link_m3u8": "https://s4.phim1280.tv/20250220/bq8R00Wm/index.m3u8"
       }
     ],
-    "id": 3752,
+    "id": 3753,
     "rating": 4.3
   },
   {
@@ -199291,7 +199351,7 @@
         "link_m3u8": "https://s5.phim1280.tv/20241021/EpVIp1tF/index.m3u8"
       }
     ],
-    "id": 3753,
+    "id": 3754,
     "rating": 4.3
   },
   {
@@ -199351,7 +199411,7 @@
         "link_m3u8": "https://s1.phim1280.tv/20240305/IL6fwkDK/index.m3u8"
       }
     ],
-    "id": 3754,
+    "id": 3755,
     "rating": 4.3
   },
   {
@@ -199376,7 +199436,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260423/DZz0FcmI/index.m3u8"
       }
     ],
-    "id": 3755,
+    "id": 3756,
     "rating": 4.3
   },
   {
@@ -199436,7 +199496,7 @@
         "link_m3u8": "https://s5.phim1280.tv/20241004/rJbabj5S/index.m3u8"
       }
     ],
-    "id": 3756,
+    "id": 3757,
     "rating": 4.3
   },
   {
@@ -199461,7 +199521,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260530/3uDsaoHC/index.m3u8"
       }
     ],
-    "id": 3757,
+    "id": 3758,
     "rating": 4.3
   },
   {
@@ -199486,7 +199546,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20251205/5oEkZwZC/index.m3u8"
       }
     ],
-    "id": 3758,
+    "id": 3759,
     "rating": 4.3
   },
   {
@@ -199536,7 +199596,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260530/1Jq1DJA7/index.m3u8"
       }
     ],
-    "id": 3759,
+    "id": 3760,
     "rating": 4.3
   },
   {
@@ -199616,7 +199676,7 @@
         "link_m3u8": "https://s4.phim1280.tv/20250218/ss1L0ecN/index.m3u8"
       }
     ],
-    "id": 3760,
+    "id": 3761,
     "rating": 4.3
   },
   {
@@ -199661,7 +199721,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260530/rIrJIrkd/index.m3u8"
       }
     ],
-    "id": 3761,
+    "id": 3762,
     "rating": 4.3
   },
   {
@@ -199686,7 +199746,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260112/7e3wl848/index.m3u8"
       }
     ],
-    "id": 3762,
+    "id": 3763,
     "rating": 4.3
   },
   {
@@ -199766,7 +199826,7 @@
         "link_m3u8": "https://s3.phim1280.tv/20240520/c6IIKjZi/index.m3u8"
       }
     ],
-    "id": 3763,
+    "id": 3764,
     "rating": 4.3
   },
   {
@@ -199816,7 +199876,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260530/rxhySl3D/index.m3u8"
       }
     ],
-    "id": 3764,
+    "id": 3765,
     "rating": 4.3
   },
   {
@@ -199876,7 +199936,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20251230/PtmCBAGB/index.m3u8"
       }
     ],
-    "id": 3765,
+    "id": 3766,
     "rating": 4.3
   },
   {
@@ -199901,7 +199961,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260730/KQ93Ya8K/index.m3u8"
       }
     ],
-    "id": 3766,
+    "id": 3767,
     "rating": 4.3
   },
   {
@@ -200001,7 +200061,7 @@
         "link_m3u8": "https://s3.phim1280.tv/20240621/tIZVZTzU/index.m3u8"
       }
     ],
-    "id": 3767,
+    "id": 3768,
     "rating": 4.3
   },
   {
@@ -200026,7 +200086,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260730/4AtWs2Kc/index.m3u8"
       }
     ],
-    "id": 3768,
+    "id": 3769,
     "rating": 4.3
   },
   {
@@ -200126,7 +200186,7 @@
         "link_m3u8": "https://s5.phim1280.tv/20241110/F7YigcNS/index.m3u8"
       }
     ],
-    "id": 3769,
+    "id": 3770,
     "rating": 4.3
   },
   {
@@ -200186,7 +200246,7 @@
         "link_m3u8": "https://s3.phim1280.tv/20240329/rXXlUQn8/index.m3u8"
       }
     ],
-    "id": 3770,
+    "id": 3771,
     "rating": 4.3
   },
   {
@@ -200211,7 +200271,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260705/k5SuDW78/index.m3u8"
       }
     ],
-    "id": 3771,
+    "id": 3772,
     "rating": 4.3
   },
   {
@@ -200236,7 +200296,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260129/XDmlex1K/index.m3u8"
       }
     ],
-    "id": 3772,
+    "id": 3773,
     "rating": 4.3
   },
   {
@@ -200376,7 +200436,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260104/n959HfR9/index.m3u8"
       }
     ],
-    "id": 3773,
+    "id": 3774,
     "rating": 4.3
   },
   {
@@ -200416,7 +200476,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260530/H7Mb1EK8/index.m3u8"
       }
     ],
-    "id": 3774,
+    "id": 3775,
     "rating": 4.3
   },
   {
@@ -200476,7 +200536,7 @@
         "link_m3u8": "https://s5.phim1280.tv/20241113/fGcf6NmM/index.m3u8"
       }
     ],
-    "id": 3775,
+    "id": 3776,
     "rating": 4.3
   },
   {
@@ -200526,7 +200586,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260330/AipI4lSP/index.m3u8"
       }
     ],
-    "id": 3776,
+    "id": 3777,
     "rating": 4.3
   },
   {
@@ -200626,7 +200686,7 @@
         "link_m3u8": "https://s5.phim1280.tv/20250520/ijSnXuSl/index.m3u8"
       }
     ],
-    "id": 3777,
+    "id": 3778,
     "rating": 4.3
   },
   {
@@ -200701,7 +200761,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20251205/3FhLcnsg/index.m3u8"
       }
     ],
-    "id": 3778,
+    "id": 3779,
     "rating": 4.3
   },
   {
@@ -200726,7 +200786,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260530/YRgBBvTy/index.m3u8"
       }
     ],
-    "id": 3779,
+    "id": 3780,
     "rating": 4.3
   },
   {
@@ -200876,7 +200936,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260804/F4E0I5qz/index.m3u8"
       }
     ],
-    "id": 3780,
+    "id": 3781,
     "rating": 4.3
   },
   {
@@ -200901,7 +200961,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260503/bMuQ3PeB/index.m3u8"
       }
     ],
-    "id": 3781,
+    "id": 3782,
     "rating": 4.3
   },
   {
@@ -200926,7 +200986,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260509/2cKpMb8c/index.m3u8"
       }
     ],
-    "id": 3782,
+    "id": 3783,
     "rating": 4.3
   },
   {
@@ -200951,7 +201011,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260202/qdGJFWVI/index.m3u8"
       }
     ],
-    "id": 3783,
+    "id": 3784,
     "rating": 4.3
   },
   {
@@ -201096,7 +201156,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20251202/EoYmMQVO/index.m3u8"
       }
     ],
-    "id": 3784,
+    "id": 3785,
     "rating": 4.3
   },
   {
@@ -201166,7 +201226,7 @@
         "link_m3u8": "https://s3.phim1280.tv/20240321/JpPwKKXv/index.m3u8"
       }
     ],
-    "id": 3785,
+    "id": 3786,
     "rating": 4.3
   },
   {
@@ -201191,7 +201251,7 @@
         "link_m3u8": "https://s3.phim1280.tv/20240828/vkCGv8EQ/index.m3u8"
       }
     ],
-    "id": 3786,
+    "id": 3787,
     "rating": 4.3
   },
   {
@@ -201216,7 +201276,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260112/nJDwVeJs/index.m3u8"
       }
     ],
-    "id": 3787,
+    "id": 3788,
     "rating": 4.3
   },
   {
@@ -201241,7 +201301,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260129/kA6FQHJx/index.m3u8"
       }
     ],
-    "id": 3788,
+    "id": 3789,
     "rating": 4.3
   },
   {
@@ -201346,7 +201406,7 @@
         "link_m3u8": "https://s4.phim1280.tv/20241118/SjaJmkcM/index.m3u8"
       }
     ],
-    "id": 3789,
+    "id": 3790,
     "rating": 4.3
   },
   {
@@ -201396,7 +201456,7 @@
         "link_m3u8": "https://s5.phim1280.tv/20241001/yNXzK1yp/index.m3u8"
       }
     ],
-    "id": 3790,
+    "id": 3791,
     "rating": 4.3
   },
   {
@@ -201426,7 +201486,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260531/ZXWstVpa/index.m3u8"
       }
     ],
-    "id": 3791,
+    "id": 3792,
     "rating": 4.3
   },
   {
@@ -201451,7 +201511,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260513/NXnhR2qN/index.m3u8"
       }
     ],
-    "id": 3792,
+    "id": 3793,
     "rating": 4.3
   },
   {
@@ -201476,7 +201536,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260123/t2a4G3hc/index.m3u8"
       }
     ],
-    "id": 3793,
+    "id": 3794,
     "rating": 4.3
   },
   {
@@ -201501,7 +201561,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260501/3KeNP8UA/index.m3u8"
       }
     ],
-    "id": 3794,
+    "id": 3795,
     "rating": 4.3
   },
   {
@@ -201581,7 +201641,7 @@
         "link_m3u8": "https://s1.phim1280.tv/20240219/FMkDfV1Z/index.m3u8"
       }
     ],
-    "id": 3795,
+    "id": 3796,
     "rating": 4.3
   },
   {
@@ -201631,7 +201691,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260530/BAJapB2u/index.m3u8"
       }
     ],
-    "id": 3796,
+    "id": 3797,
     "rating": 4.3
   },
   {
@@ -201711,7 +201771,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20250523/idh4nnZV/index.m3u8"
       }
     ],
-    "id": 3797,
+    "id": 3798,
     "rating": 4.3
   },
   {
@@ -201791,7 +201851,7 @@
         "link_m3u8": "https://s4.phim1280.tv/20241127/XWsd0mPp/index.m3u8"
       }
     ],
-    "id": 3798,
+    "id": 3799,
     "rating": 4.3
   },
   {
@@ -201816,7 +201876,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260513/0IRL9Qml/index.m3u8"
       }
     ],
-    "id": 3799,
+    "id": 3800,
     "rating": 4.3
   },
   {
@@ -201841,7 +201901,7 @@
         "link_m3u8": "https://s4.phim1280.tv/20240928/1lBTlcal/index.m3u8"
       }
     ],
-    "id": 3800,
+    "id": 3801,
     "rating": 4.3
   },
   {
@@ -201911,7 +201971,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20251217/HuddSTdR/index.m3u8"
       }
     ],
-    "id": 3801,
+    "id": 3802,
     "rating": 4.3
   },
   {
@@ -201991,7 +202051,7 @@
         "link_m3u8": "https://s5.phim1280.tv/20250115/k2oW95bF/index.m3u8"
       }
     ],
-    "id": 3802,
+    "id": 3803,
     "rating": 4.3
   },
   {
@@ -202096,7 +202156,7 @@
         "link_m3u8": "https://s5.phim1280.tv/20241106/NTMXZYsY/index.m3u8"
       }
     ],
-    "id": 3803,
+    "id": 3804,
     "rating": 4.3
   },
   {
@@ -202166,7 +202226,7 @@
         "link_m3u8": "https://s4.phim1280.tv/20240920/as3hI5u2/index.m3u8"
       }
     ],
-    "id": 3804,
+    "id": 3805,
     "rating": 4.3
   },
   {
@@ -202191,7 +202251,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260510/Zkl4P1EH/index.m3u8"
       }
     ],
-    "id": 3805,
+    "id": 3806,
     "rating": 4.3
   },
   {
@@ -202271,7 +202331,7 @@
         "link_m3u8": "https://s5.phim1280.tv/20241103/cmvi3djd/index.m3u8"
       }
     ],
-    "id": 3806,
+    "id": 3807,
     "rating": 4.3
   },
   {
@@ -202616,7 +202676,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260820/zXXPSEdT/index.m3u8"
       }
     ],
-    "id": 3807,
+    "id": 3808,
     "rating": 4.3
   },
   {
@@ -202781,7 +202841,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20250711/l4Rh3qFn/index.m3u8"
       }
     ],
-    "id": 3808,
+    "id": 3809,
     "rating": 4.3
   },
   {
@@ -202806,7 +202866,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20260408/9SplXQ6Y/index.m3u8"
       }
     ],
-    "id": 3809,
+    "id": 3810,
     "rating": 4.3
   },
   {
@@ -202856,7 +202916,7 @@
         "link_m3u8": "https://s4.phim1280.tv/20241024/1JXpfHaN/index.m3u8"
       }
     ],
-    "id": 3810,
+    "id": 3811,
     "rating": 4.3
   },
   {
@@ -202881,7 +202941,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260704/4eNnJ3tJ/index.m3u8"
       }
     ],
-    "id": 3811,
+    "id": 3812,
     "rating": 4.3
   },
   {
@@ -202916,7 +202976,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260530/2UaZRw9O/index.m3u8"
       }
     ],
-    "id": 3812,
+    "id": 3813,
     "rating": 4.3
   },
   {
@@ -203016,7 +203076,7 @@
         "link_m3u8": "https://s4.phim1280.tv/20250107/CoUCWdqS/index.m3u8"
       }
     ],
-    "id": 3813,
+    "id": 3814,
     "rating": 4.3
   },
   {
@@ -203041,7 +203101,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20251217/AMAGUIRp/index.m3u8"
       }
     ],
-    "id": 3814,
+    "id": 3815,
     "rating": 4.3
   },
   {
@@ -203111,7 +203171,7 @@
         "link_m3u8": "https://s4.phim1280.tv/20240919/JTKtvdFp/index.m3u8"
       }
     ],
-    "id": 3815,
+    "id": 3816,
     "rating": 4.3
   },
   {
@@ -203171,7 +203231,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260603/xxs5S1Q3/index.m3u8"
       }
     ],
-    "id": 3816,
+    "id": 3817,
     "rating": 4.3
   },
   {
@@ -203196,7 +203256,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20250526/REwM5hzW/index.m3u8"
       }
     ],
-    "id": 3817,
+    "id": 3818,
     "rating": 4.3
   },
   {
@@ -203221,7 +203281,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260827/eqAjJrlG/index.m3u8"
       }
     ],
-    "id": 3818,
+    "id": 3819,
     "rating": 4.3
   },
   {
@@ -203281,7 +203341,7 @@
         "link_m3u8": "https://s4.phim1280.tv/20250222/lQ5uY1R2/index.m3u8"
       }
     ],
-    "id": 3819,
+    "id": 3820,
     "rating": 4.3
   },
   {
@@ -203351,7 +203411,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20251101/PLMc3Bcm/index.m3u8"
       }
     ],
-    "id": 3820,
+    "id": 3821,
     "rating": 4.3
   },
   {
@@ -203401,7 +203461,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260511/iiHzVGYX/index.m3u8"
       }
     ],
-    "id": 3821,
+    "id": 3822,
     "rating": 4.3
   },
   {
@@ -203501,7 +203561,7 @@
         "link_m3u8": "https://s5.phim1280.tv/20241103/8sFm6cZH/index.m3u8"
       }
     ],
-    "id": 3822,
+    "id": 3823,
     "rating": 4.3
   },
   {
@@ -203526,7 +203586,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260512/ATFvPQfw/index.m3u8"
       }
     ],
-    "id": 3823,
+    "id": 3824,
     "rating": 4.3
   },
   {
@@ -203586,7 +203646,7 @@
         "link_m3u8": "https://s1.phim1280.tv/20231223/QApbEeIy/index.m3u8"
       }
     ],
-    "id": 3824,
+    "id": 3825,
     "rating": 4.3
   },
   {
@@ -203686,7 +203746,7 @@
         "link_m3u8": "https://s3.phim1280.tv/20240321/IAMAj2ti/index.m3u8"
       }
     ],
-    "id": 3825,
+    "id": 3826,
     "rating": 4.3
   },
   {
@@ -203786,7 +203846,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20250720/DW2z5n6m/index.m3u8"
       }
     ],
-    "id": 3826,
+    "id": 3827,
     "rating": 4.3
   },
   {
@@ -203836,7 +203896,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260511/tkTAV0eo/index.m3u8"
       }
     ],
-    "id": 3827,
+    "id": 3828,
     "rating": 4.3
   },
   {
@@ -203936,7 +203996,7 @@
         "link_m3u8": "https://s5.phim1280.tv/20241105/yb8hCaCD/index.m3u8"
       }
     ],
-    "id": 3828,
+    "id": 3829,
     "rating": 4.3
   },
   {
@@ -203961,7 +204021,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20251205/Cu1RGU3C/index.m3u8"
       }
     ],
-    "id": 3829,
+    "id": 3830,
     "rating": 4.3
   },
   {
@@ -204031,7 +204091,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260830/ilTOsza5/index.m3u8"
       }
     ],
-    "id": 3830,
+    "id": 3831,
     "rating": 4.3
   },
   {
@@ -204101,7 +204161,7 @@
         "link_m3u8": "https://s5.phim1280.tv/20241022/YbozOtvQ/index.m3u8"
       }
     ],
-    "id": 3831,
+    "id": 3832,
     "rating": 4.3
   },
   {
@@ -204126,7 +204186,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260902/smyav5m4/index.m3u8"
       }
     ],
-    "id": 3832,
+    "id": 3833,
     "rating": 4.3
   },
   {
@@ -204151,7 +204211,7 @@
         "link_m3u8": "https://v7.kkphimplayer7.com/20260907/gJMWg6L7/index.m3u8"
       }
     ],
-    "id": 3833,
+    "id": 3834,
     "rating": 4.3
   },
   {
@@ -204211,7 +204271,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20251105/mP0xmark/index.m3u8"
       }
     ],
-    "id": 3834,
+    "id": 3835,
     "rating": 4.3
   },
   {
@@ -204271,7 +204331,7 @@
         "link_m3u8": "https://s6.kkphimplayer6.com/20250704/D8lhUecI/index.m3u8"
       }
     ],
-    "id": 3835,
+    "id": 3836,
     "rating": 4.3
   },
   {
@@ -204296,7 +204356,7 @@
         "link_m3u8": "https://a.kvp726.com/20260921/pQnXU5SK/index.m3u8"
       }
     ],
-    "id": 3836,
+    "id": 3837,
     "rating": 4.3
   },
   {
@@ -204321,7 +204381,7 @@
         "link_m3u8": "https://a.kvp726.com/20260925/zS0NwNmM/index.m3u8"
       }
     ],
-    "id": 3837,
+    "id": 3838,
     "rating": 4.3
   },
   {
@@ -204491,7 +204551,7 @@
         "link_m3u8": "https://a.kvp726.com/20260928/GU7YFoBi/index.m3u8"
       }
     ],
-    "id": 3838,
+    "id": 3839,
     "rating": 4.3
   },
   {
@@ -204551,7 +204611,7 @@
         "link_m3u8": "https://a.kvp726.com/20261017/SYoeqyfP/index.m3u8"
       }
     ],
-    "id": 3839,
+    "id": 3840,
     "rating": 4.3
   },
   {
@@ -204606,7 +204666,7 @@
         "link_m3u8": "https://s2.phim1280.tv/20240118/4tKh3vBd/index.m3u8"
       }
     ],
-    "id": 3840,
+    "id": 3841,
     "rating": 4.3
   },
   {
@@ -204651,7 +204711,7 @@
         "link_m3u8": "https://s2.phim1280.tv/20240118/5rwTXE1s/index.m3u8"
       }
     ],
-    "id": 3841,
+    "id": 3842,
     "rating": 4.3
   },
   {
@@ -204721,7 +204781,7 @@
         "link_m3u8": "https://a.kvp726.com/20261110/kreEhkSe/index.m3u8"
       }
     ],
-    "id": 3842,
+    "id": 3843,
     "rating": 4.3
   },
   {
@@ -204751,7 +204811,7 @@
         "link_m3u8": "https://a.kvp726.com/20261116/MgA7JQ9T/index.m3u8"
       }
     ],
-    "id": 3843,
+    "id": 3844,
     "rating": 4.3
   }
 ]
