@@ -222088,5 +222088,30 @@
     ],
     "id": 4367,
     "rating": 4.3
+  },
+  {
+    "slug": "the-passengers-of-the-night-h",
+    "title": "Những hành khách của đêm",
+    "origin_title": "Passengers of The Night",
+    "year": 2023,
+    "genre": "Hành Động",
+    "country": "Mỹ",
+    "type": "single",
+    "quality": "1080p FHD",
+    "duration": "111 phút",
+    "poster": "https://phimimg.com/uploads/movies/20261226/the-passengers-of-the-night-h-poster.webp",
+    "backdrop": "https://phimimg.com/uploads/movies/20261226/the-passengers-of-the-night-h-thumb.webp",
+    "description": "Bộ phim phát hành năm 2023.",
+    "m3u8_url": "https://a.kvp1226.com/20261226/dVWikHsi/index.m3u8",
+    "local_mp4": "E:\\Phim\\Phim_Le_MP4\\the-passengers-of-the-night-h.mp4",
+    "episodes": [
+      {
+        "name": "Full",
+        "slug": "full",
+        "link_m3u8": "https://a.kvp1226.com/20261226/dVWikHsi/index.m3u8"
+      }
+    ],
+    "id": 4368,
+    "rating": 4.3
   }
 ]
